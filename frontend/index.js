@@ -1,0 +1,1 @@
+alert("Hello, are you ready to be infinite?");
